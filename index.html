@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Chill Guys - Market Day</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #ffffff;
+      color: #000;
+    }
+
+    /* NAVIGATION BAR */
+    .navbar {
+      background-color: #001f3f;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 40px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-size: 1.1em;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #9AE7FF;
+    }
+
+    /* EMAIL BUTTON RIGHT */
+    .email-link {
+      margin-left: auto;
+    }
+
+    /* SECTION STYLING */
+    section {
+      padding: 80px 40px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #001f3f;
+      font-size: 2em;
+      border-bottom: 3px solid #9AE7FF;
+      padding-bottom: 10px;
+      margin-bottom: 30px;
+    }
+
+    p {
+      font-size: 1.2em;
+      line-height: 1.7em;
+    }
+
+    /* DECORATIVE */
+    .decorative-bar {
+      height: 10px;
+      background-color: #9AE7FF;
+      width: 100%;
+    }
+
+    @media (max-width: 600px) {
+      .nav-links {
+        gap: 20px;
+        flex-wrap: wrap;
+      }
+
+      .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .email-link {
+        margin-left: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <div class="navbar">
+    <div class="nav-links">
+      <a href="#about">About Us</a>
+      <a href="#offer">What We Offer</a>
+    </div>
+    <div class="nav-links email-link">
+      <a href="mailto:chillguyshelpline@gmail.com">Email Us</a>
+    </div>
+  </div>
+
+  <!-- Decorative Bar -->
+  <div class="decorative-bar"></div>
+
+  <!-- ABOUT US SECTION -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      We are a group of Year Six students from Aintree Primary School, proudly representing class 6R. 
+      As part of our school’s annual Market Day project, we have created an exciting stall that combines creativity, 
+      teamwork, and fun. This project is designed to give us real-world experience in running a small business — 
+      from planning and budgeting to marketing and customer service. For this event, we’ve also proudly collaborated 
+      with another amazing group, <strong>The Better Ones</strong>, to bring you an even more engaging and rewarding 
+      experience. Together, we’re working to make Market Day an unforgettable event for everyone involved.
+    </p>
+  </section>
+
+  <!-- Decorative Bar -->
+  <div class="decorative-bar"></div>
+
+  <!-- WHAT WE OFFER SECTION -->
+  <section id="offer">
+    <h2>What We Offer</h2>
+    <p>
+      We offer a fun and interactive experience full of entertaining games and challenges designed to get everyone 
+      involved and having a great time. Each game session costs just <strong>$2</strong>, and for those who want 
+      to play again, we offer a <strong>bundle deal</strong> — your second game in a row is only <strong>$3</strong>, 
+      which is 50% off. To make things even more exciting, we’re running a raffle that participants can enter 
+      for just <strong>$1</strong>. This gives you the chance to win one of two exciting prizes: a collectible 
+      <strong>Labubu box</strong> or a <strong>$10 Roblox gift card</strong>. Whether you're here to play, win, or both, 
+      our stall is all about bringing fun, energy, and rewards to Aintree’s Market Day!
+    </p>
+  </section>
+
+  <!-- Decorative Bar -->
+  <div class="decorative-bar"></div>
+
+</body>
+</html>
